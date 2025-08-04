@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Ti ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 4rem;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 1rem;
+            text-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            letter-spacing: -0.02em;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: rgba(255,255,255,0.9);
+            font-weight: 300;
+            margin-bottom: 2rem;
+        }
+
+        .main-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+            border: 1px solid rgba(255,255,255,0.2);
+            animation: fadeInUp 1s ease-out 0.3s both;
+        }
+
+        .blog-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 2px solid #f1f3f4;
+        }
+
+        .blog-title {
+            font-size: 2.5rem;
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .blog-tagline {
+            color: #7f8c8d;
+            font-size: 1.1rem;
+            font-style: italic;
+        }
+
+        .content-section {
+            margin-bottom: 3rem;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: #34495e;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+            position: relative;
+            padding-left: 1rem;
+        }
+
+        .section-title::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 4px;
+            height: 30px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 2px;
+        }
+
+        .content-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 1.5rem;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(240, 147, 251, 0.3);
+        }
+
+        .highlight-text {
+            font-size: 1.3rem;
+            font-weight: 500;
+            line-height: 1.6;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .feature-card {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #e9ecef;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-title {
+            font-size: 1.3rem;
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .feature-desc {
+            color: #7f8c8d;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 2px solid #f1f3f4;
+        }
+
+        .footer-text {
+            color: #7f8c8d;
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .heart {
+            color: #e74c3c;
+            animation: heartbeat 2s infinite;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .main-card {
+                padding: 2rem;
+            }
+
+            .blog-title {
+                font-size: 2rem;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="hero-title">Un Espacio Especial</h1>
+            <p class="hero-subtitle">Dedicado con todo mi cariño</p>
+        </header>
+
+        <main class="main-card">
+            <div class="blog-header">
+                <h2 class="blog-title">Para Ti</h2>
+                <p class="blog-tagline">"Los gestos más pequeños a menudo tienen el mayor significado"</p>
+            </div>
+
+            <div class="content-section">
+                <h3 class="section-title">Un Mensaje del Corazón</h3>
+                <p class="content-text">
+                    Hay momentos en la vida en los que las palabras se quedan cortas para expresar lo que realmente sentimos. 
+                    Esta página web es mi manera de decirte lo especial que eres para mí, y cómo tu presencia ilumina mis días 
+                    de una manera que nunca pensé posible.
+                </p>
+                <p class="content-text">
+                    Cada detalle de este espacio ha sido pensado para ti, con el mismo cuidado y atención que pongo en todo 
+                    lo que tiene que ver contigo. Porque mereces algo único, algo que refleje lo extraordinario que eres.
+                </p>
+            </div>
+
+            <div class="highlight-box">
+                <p class="highlight-text">
+                    "Eres la razón por la que creo en la magia de los pequeños momentos y en la belleza de los gestos sinceros."
+                </p>
+            </div>
+
+            <div class="content-section">
+                <h3 class="section-title">Lo Que Este Espacio Representa</h3>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">✨</div>
+                        <h4 class="feature-title">Momentos Únicos</h4>
+                        <p class="feature-desc">Cada recuerdo compartido, cada sonrisa, cada conversación que hace especial nuestro vínculo.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">💝</div>
+                        <h4 class="feature-title">Gratitud Infinita</h4>
+                        <p class="feature-desc">Por tu forma de ser, por tu presencia, y por todo lo que aportas a mi vida cada día.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🌟</div>
+                        <h4 class="feature-title">Admiración Sincera</h4>
+                        <p class="feature-desc">Por tu fuerza, tu bondad, tu inteligencia y todas esas cualidades que te hacen tan especial.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h3 class="section-title">Una Promesa</h3>
+                <p class="content-text">
+                    Este no es solo un gesto de un momento, sino una promesa de que siempre encontraré maneras de recordarte 
+                    lo importante que eres. En los días buenos y en los difíciles, en las celebraciones y en los momentos 
+                    silenciosos, quiero que sepas que tienes a alguien que piensa en ti con cariño.
+                </p>
+                <p class="content-text">
+                    Que este espacio digital sea un recordatorio tangible de algo intangible pero real: el aprecio, el cariño 
+                    y la admiración que siento por ti. Porque las personas como tú merecen ser celebradas, no solo en ocasiones 
+                    especiales, sino todos los días.
+                </p>
+            </div>
+
+            <div class="footer">
+                <p class="footer-text">
+                    Hecho con mucho <span class="heart">❤️</span> y dedicación
+                </p>
+                <p class="footer-text">
+                    Para alguien verdaderamente especial
+                </p>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
